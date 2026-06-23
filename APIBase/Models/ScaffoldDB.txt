@@ -1,0 +1,1 @@
+﻿Scaffold-DbContext -connection "Name=[NameConnection]" -provider Microsoft.EntityFrameworkCore.SqlServer -OutputDir 'Models/[FolderModelName]' -ContextDir 'Models/[FolderContextName]' -Force -Tables [TableName1,TableName2...]
